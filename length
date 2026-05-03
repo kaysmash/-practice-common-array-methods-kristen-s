@@ -1,0 +1,37 @@
+let drinks = ["lemonade", "iced tea", "coke"];
+console.log(drinks.length); // Output: 3
+
+let pastries = ["croissant", "danish", "muffin"];
+console.log(pastries.length); // Output: 3
+
+console.log(drinks[0]); // Output: "lemonade"
+console.log(pastries[1]); // Output: "danish"
+let order1 = drinks[0] + " and " + pastries[1];
+console.log(order1); // Output: "lemonade and danish"
+
+console.log(drinks[1]); // Output: "iced tea"
+console.log(pastries[2]); // Output: "muffin"
+let order2 = drinks[1] + " and " + pastries[2];
+console.log(order2); // Output: "iced tea and muffin"
+
+console.log(drinks[2]); // Output: "coke"
+console.log(pastries[0]); // Output: "croissant"
+let order3 = drinks[2] + " and " + pastries[0];
+console.log(order3); // Output: "coke and croissant"
+
+let orderCall = `Orders are up! We need ${order1}, ${order2}, and ${order3}.`;
+console.log(orderCall); // Output: "Orders are up! We need lemonade and danish, iced tea and muffin, and coke and croissant."
+
+let allOrders = [order1, order2, order3];
+console.log(allOrders.length); // Output: 3
+
+for (let i = 0; i < drinks.length; i++) {
+   console.log(drinks[i]); // Output: "lemonade", "iced tea", "coke"
+}
+
+let order4 = drinks[0] + " and " + pastries[0];
+console.log(order4); // Output: "lemonade and croissant"
+
+allOrders.push(order4);
+console.log(allOrders.length); // Output: 4
+console.log(allOrders); // Output: ["lemonade and danish", "iced tea and muffin", "coke and croissant", "lemonade and croissant"]
